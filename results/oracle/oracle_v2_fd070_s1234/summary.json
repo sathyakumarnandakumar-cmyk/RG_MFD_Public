@@ -1,0 +1,36 @@
+{
+  "baselines": {
+    "B": 6767.565530023289,
+    "U": 6767.483964064704
+  },
+  "U_vs_B_pct": -0.0012052481534642397,
+  "best": {
+    "total_tt_veh_h": 6767.045508668919,
+    "episode": 30,
+    "gap_vs_B_pct": 0.007684023923570917,
+    "mode": "greedy",
+    "metrics": {
+      "total_tt_veh_h": 6767.045508668919,
+      "mean_tt_s": 1083.6905618864816,
+      "mean_tt_cav_s": 1085.098334900787,
+      "mean_tt_hdv_s": 1081.5792937174685,
+      "rij_total_tt_veh_h": 5227.732990545009,
+      "completed": 22480,
+      "total_vehicles": 22480,
+      "completion_rate": 1.0,
+      "events": 71181,
+      "peak_pct_critical": 45.80369843527738,
+      "frac_min_speed": 0.0,
+      "frac_over_jam": 0.0
+    }
+  },
+  "episodes_run": 120,
+  "scenario": {
+    "seed": 1234,
+    "fd": 0.7,
+    "rho": 0.6,
+    "init_acc": 0.3,
+    "ban_revisit": true,
+    "net": "7_region_new"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "arm": "B",
+  "arm_label": "routing-only control (rho=0.6 physics, everyone on Dijkstra)",
+  "demand": 1.3,
+  "seed": 2026,
+  "network": "networks/7_region_new",
+  "mfd_profile": "7_region_new",
+  "cav_penetration_requested": 0.6,
+  "pen_factor_applied": 1.4869,
+  "pen_factor_effective_rho": 0.6,
+  "init_acc_scale": 0.3,
+  "ban_revisit": true,
+  "k_shortest_paths": false,
+  "events": 123344,
+  "truncated": false,
+  "completed_vehicles": 38227,
+  "total_vehicles": 38227,
+  "completion_rate": 1.0,
+  "clearing_time_s": 6986.2,
+  "tfinq_s": 3600.0,
+  "wall_seconds": 252.4,
+  "travel_time": {
+    "all": {
+      "n": 38227,
+      "mean_tt_s": 1569.58,
+      "median_tt_s": 1442.12,
+      "p95_tt_s": 3370.85,
+      "max_tt_s": 4680.64,
+      "total_tt_veh_h": 16666.7
+    },
+    "rij_only": {
+      "n": 29282,
+      "mean_tt_s": 1739.2,
+      "median_tt_s": 1619.28,
+      "p95_tt_s": 3504.08,
+      "max_tt_s": 4680.64,
+      "total_tt_veh_h": 14146.4
+    },
+    "uniformity_check": {
+      "cav_mean_tt_s": 1566.17,
+      "hdv_mean_tt_s": 1574.68,
+      "ratio": 0.9946,
+      "cav_n": 22936,
+      "hdv_n": 15291
+    }
+  },
+  "congestion": {
+    "peak_accumulation": 5011.0,
+    "peak_pct_of_critical": 178.2,
+    "peak_pct_of_jam": 90.5,
+    "n_critical": 2812.0,
+    "n_jam": 5536.0,
+    "sim_time_last_event_s": 6986.2,
+    "concentration_at_peak": 1.674,
+    "busiest_region_at_peak": 1,
+    "region_peaks": [
+      5011.0,
+      2765.0,
+      1882.0,
+      1919.0,
+      2314.0,
+      2274.0,
+      2764.0
+    ],
+    "frac_region_time_at_min_speed": 0.0,
+    "frac_region_time_over_jam": 0.0,
+    "frac_region_time_over_critical": 0.06813,
+    "min_speed_floor_m_s": 0.5
+  },
+  "breakdown": {
+    "stranded_vehicles": false,
+    "clearing_past_tfinq_mult": false,
+    "clearing_mult_used": 4.0,
+    "clearing_over_tfinq": 1.94,
+    "over_critical": true,
+    "over_jam_peak": false,
+    "min_speed_clamped": false,
+    "polynomial_negative": false,
+    "event_cap_hit": false,
+    "numerically_suspect": false,
+    "broken": false
+  }
+}

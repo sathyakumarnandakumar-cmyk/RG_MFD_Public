@@ -1,0 +1,33 @@
+{
+  "B": {
+    "total_tt_veh_h": 7785.389634310186,
+    "mean_tt_s": 1115.4297243410144,
+    "mean_tt_cav_s": 1115.3356933997472,
+    "mean_tt_hdv_s": 1115.570742689562,
+    "rij_total_tt_veh_h": 6161.001471460584,
+    "completed": 25127,
+    "total_vehicles": 25127,
+    "completion_rate": 1.0,
+    "events": 79934,
+    "peak_pct_critical": 55.832147937411094,
+    "frac_min_speed": 0.0,
+    "frac_over_jam": 0.0,
+    "wall_s": 79.98565340042114
+  },
+  "U": {
+    "total_tt_veh_h": 7785.36466533626,
+    "mean_tt_s": 1115.426146981754,
+    "mean_tt_cav_s": 1115.3294851830085,
+    "mean_tt_hdv_s": 1115.5711108313453,
+    "rij_total_tt_veh_h": 6160.962895501279,
+    "completed": 25127,
+    "total_vehicles": 25127,
+    "completion_rate": 1.0,
+    "events": 79852,
+    "peak_pct_critical": 55.832147937411094,
+    "frac_min_speed": 0.0,
+    "frac_over_jam": 0.0,
+    "wall_s": 103.37472987174988
+  },
+  "U_vs_B_pct": -0.00032071579071282113
+}

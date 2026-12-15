@@ -1,0 +1,11 @@
+{
+  "expected_veh_h": 7833.711182593438,
+  "replayed_veh_h": 9936.219431921641,
+  "abs_diff_veh_h": 2102.5082493282034,
+  "decisions_saved": 19386,
+  "decisions_replayed": 19386,
+  "uid_mismatches": 17787,
+  "extra_decisions": 5973,
+  "ok": false,
+  "wall_s": 125.2
+}
